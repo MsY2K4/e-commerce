@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Product</title>
+  <link rel="stylesheet" type="text/css" href="add_product.css">
+</head>
+<body>
+  <h1>Add Product</h1>
+  <form id="addProductForm" method="post" action="add_product.php" enctype="multipart/form-data">
+    <label for="image">Image:</label>
+    <input type="file" name="image" id="image" accept="image/*"><br><br>
+    <label for="name">Name:</label>
+    <input type="text" name="name" id="name" required><br><br>
+    <label for="price">Price:</label>
+    <input type="number" name="price" id="price" step="0.01" required><br><br>
+    <label for="quantity">Quantity:</label>
+    <input type="number" name="quantity" id="quantity" required><br><br>
+    <label for="description">Description:</label><br>
+    <textarea name="description" id="description" rows="5" required></textarea><br><br>
+    <input type="submit" value="Add Product">
+  </form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!-- create_employee.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Create Employee</title>
+</head>
+<body>
+  <h2>Create Employee</h2>
+  <form action="add_employee.php" method="POST">
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required><br><br>
+    
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required><br><br>
+    
+    <label for="employee_type">Employee Type:</label>
+    <select id="employee_type" name="employee_type" required>
+      <option value="">Select Employee Type</option>
+      <option value="Manager">Manager</option>
+      <option value="Supervisor">Supervisor</option>
+      <option value="Staff">Staff</option>
+    </select><br><br>
+    
+    <input type="submit" value="Create Employee">
+  </form>
+</body>
+</html>
